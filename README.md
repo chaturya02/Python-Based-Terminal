@@ -5,6 +5,7 @@ A fully functional command terminal that mimics real system terminal behavior, b
 ## 🌐 Live Demo
 
 **Try it now:** [https://python-terminal.vercel.app/](https://python-terminal.vercel.app/)
+**Video Explanation:** [Click here](https://drive.google.com/file/d/1ni1U8FePjCpwhd62-s77XK_8mJdbyvie/view?usp=sharing)
 
 ## ✨ Features
 
