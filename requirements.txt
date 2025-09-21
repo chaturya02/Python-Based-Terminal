@@ -1,0 +1,18 @@
+# Core dependencies
+flask==2.3.3
+flask-cors==4.0.0
+flask-socketio==5.3.6
+python-socketio==5.9.0
+
+# AI and ML
+google-generativeai==0.3.2
+
+# System monitoring and utilities
+psutil==5.9.6
+colorama==0.4.6
+
+# CLI enhancements
+prompt-toolkit==3.0.39
+
+# Development and testing
+requests==2.31.0

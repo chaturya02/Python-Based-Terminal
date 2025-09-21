@@ -1,0 +1,43 @@
+# Python Terminal - Example Commands
+
+## Basic Navigation Commands
+ls                          # List directory contents
+pwd                         # Show current directory
+cd /path/to/directory       # Change directory
+cd ..                       # Go to parent directory
+mkdir newfolder             # Create new directory
+
+## File Operations
+cat filename.txt            # Display file contents
+rm filename.txt             # Remove file (moves to recycle bin)
+rm -rf foldername          # Remove directory recursively
+
+## System Information
+date                        # Show current date and time (IST)
+whoami                      # Show current user
+uname                       # Show system information
+ps                          # List running processes
+
+## Terminal Features
+history                     # Show command history
+clear                       # Clear terminal screen
+help                        # Show help information
+exit                        # Exit terminal
+
+## Natural Language Examples (AI-powered)
+"create a new folder called projects"
+"show me the contents of the current directory"
+"what files are in this folder?"
+"delete the old backup files"
+"go to the home directory"
+"tell me the current time"
+
+## Recycle Bin Commands
+recycle list               # Show items in recycle bin
+recycle restore filename   # Restore file from recycle bin
+recycle empty             # Empty recycle bin
+
+## Advanced Usage
+ls -la                     # List with detailed information
+cd ~                       # Go to home directory
+mkdir -p path/to/nested/dir # Create nested directories

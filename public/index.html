@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Terminal - Web Interface</title>
+    <link rel="stylesheet" href="terminal.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="terminal-container">
+        <div id="terminal-header">
+            <div id="terminal-title">
+                <span class="icon">🖥️</span>
+                Python Terminal
+                <span id="connection-status" class="status connected">Ready</span>
+            </div>
+            <div class="terminal-controls">
+                <button type="button" id="clear-btn" title="Clear Terminal">🗑️ Clear</button>
+                <button type="button" id="ai-toggle" title="Toggle AI Suggestions">🤖 AI</button>
+            </div>
+        </div>
+
+        <div id="terminal-content">
+            <div id="terminal-output"></div>
+            <div id="terminal-input-line">
+                <span id="terminal-prompt">user@vercel:~$</span>
+                <input type="text" id="terminal-input" autocomplete="off" spellcheck="false" placeholder="Type a command or natural language query...">
+            </div>
+        </div>
+
+        <div id="ai-suggestions-panel" class="hidden">
+            <div class="panel-header">🤖 AI Suggestions</div>
+            <div id="ai-suggestions-content"></div>
+        </div>
+    </div>
+
+    <!-- Welcome Modal -->
+    <div id="welcome-modal" class="modal">
+        <div class="modal-content">
+            <h2>🖥️ Welcome to Python Terminal</h2>
+            <p>A fully-featured command terminal built in Python with AI-powered natural language processing, now running on Vercel!</p>
+
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">📁</div>
+                    <div class="feature-text">
+                        <strong>File Operations</strong><br>
+                        ls, cd, mkdir, rm, cp, mv, cat, find, grep
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">⚙️</div>
+                    <div class="feature-text">
+                        <strong>System Monitoring</strong><br>
+                        ps, top, kill, env, whoami
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🤖</div>
+                    <div class="feature-text">
+                        <strong>AI Natural Language</strong><br>
+                        "list all files", "create new folder"
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">☁️</div>
+                    <div class="feature-text">
+                        <strong>Serverless</strong><br>
+                        Deployed on Vercel with instant scaling
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-actions">
+                <button type="button" id="close-modal" class="primary-btn">Get Started</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading indicator -->
+    <div id="loading" class="hidden">
+        <div class="spinner"></div>
+        <span>Processing command...</span>
+    </div>
+
+    <!-- Error toast -->
+    <div id="error-toast" class="toast hidden">
+        <div class="toast-content">
+            <span class="toast-icon">❌</span>
+            <span id="error-message">An error occurred</span>
+        </div>
+    </div>
+
+    <script src="terminal.js"></script>
+</body>
+</html>

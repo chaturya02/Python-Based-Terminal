@@ -1,0 +1,3 @@
+"""
+Core terminal processing module
+"""
